@@ -1,0 +1,1 @@
+![](https://stock.adobe.com/in/search?k=%22letter+r+logo%22&asset_id=553375180)
